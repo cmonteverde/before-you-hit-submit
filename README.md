@@ -1,17 +1,23 @@
 # Before you hit submit
 
-A free Claude skill that runs the 90-point "Before you hit submit" manuscript checklist on your draft.
+A free Claude skill that runs the 90-point "Before you hit submit" manuscript checklist on your draft and gives you a PDF report.
 
 Made by Corrie Monteverde, PhD ([@corriephd](https://www.instagram.com/corriephd/)). I wish I'd had this when I wrote my first paper, so I built it from my own manuscript template and a study of 100 highly cited papers in Nature, Science, PNAS and PLOS journals.
 
+> **Please read this first.** This checklist is a guide, not a complete review. It won't cover everything, and some checks may not fit your field, study type or journal. Please don't rely on the score alone. It can't predict a journal's decision, and AI can miss things or get them wrong. Use it as a starting point, then go by your journal's guidelines, your co-authors and your own judgment.
+
 ## What it does
 
-Share your draft (or one section), tell Claude your journal and study type, and it:
+Share your draft (or one section) and tell Claude your journal, study type and whether it's a first submission, a revision or going to a new journal. Then it:
 
 - runs 61 core checks for every paper, plus the add-on for your study type (quantitative, qualitative, health and clinical, modeling, reviews or mixed methods)
-- scores your paper out of 400 and tells you where you stand
-- flags every must-pass check that needs fixing before you submit
-- suggests fixes, with example rewrites quoted from your own draft
+- counts what can be counted (words, citations against references, missing DOIs, image resolution, line numbers, file properties and leftover placeholders)
+- looks for numbers, facts and names that don't match across your files
+- scores your paper out of 400, by section too, and lists what's working
+- sorts fixes into "Fix before submitting," "Worth improving" and "Optional," with example rewrites quoted from your own draft
+- gives you the report as a PDF, and rescores after you make changes
+
+Your draft stays private: the skill never puts its text into a web search.
 
 ## Add it to Claude
 
@@ -21,7 +27,7 @@ Share your draft (or one section), tell Claude your journal and study type, and 
 
 Then attach your draft and ask:
 
-> Run the Before you hit submit checklist on my draft. My journal is [journal name], and it's a [study type] study.
+> Run the Before you hit submit checklist on my draft. My journal is [journal name], it's a [study type] study, and it's a [first submission / revision / new journal].
 
 ## Want the checklist and workbook too?
 
