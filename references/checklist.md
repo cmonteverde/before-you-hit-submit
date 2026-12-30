@@ -4,14 +4,18 @@
 
 I wish I'd had this when I wrote my first paper. I built it from my own manuscript template and a study of 100 highly cited papers in Nature, Science, PNAS and PLOS journals, then kept the checks that matter at submission.
 
+> **Please read this first.** This checklist is a guide, not a complete review. It won't cover everything, and some checks may not fit your field, study type or journal. Please don't rely on the score alone. It can't predict a journal's decision, and AI can miss things or get them wrong. Use it as a starting point, then go by your journal's guidelines, your co-authors and your own judgment.
+
 ## How to score it
 
-There are two kinds of checks. Scored checks (25 of them) are the ones the strongest papers get right: rate each from 0 to 4, multiply by its points, add them up and divide by 400. The points add up to 100, so the best total is 400. Must-pass checks (36 core, plus the add-on for the study type) are yes or no, and any no gets fixed before submitting, whatever the score.
+There are two kinds of checks. Scored checks (25 of them) are the ones the strongest papers get right: rate each from 0 to 4, multiply by its points, add them up and divide by 400. The points add up to 100, so the best total is 400. Must-pass checks (36 core, plus the add-on for the study type) are yes or no. A no is something to look at whatever the score. Fix ethics, disclosures, accuracy and firm journal rules before submitting, and use your judgment on the rest. If a check doesn't fit your paper, skip it.
 
-- 85% and up: Ready. Polish and check the journal's limits.
-- 70 to 84%: Minor revision. Fix the two or three lowest.
-- 50 to 69%: Major revision. One section is off. Rebuild it.
-- Under 50%: Start from the abstract. Rewrite it, then rework each section from it.
+- 85% and up: Nearly there. Polish and check the journal's limits.
+- 70 to 84%: A few things to strengthen. Start with the two or three lowest.
+- 50 to 69%: Needs focused work. Find the section that's pulling the score down and rework it.
+- Under 50%: Start with the abstract. Rewrite it, then rework each section from it.
+
+The bands describe the draft against this checklist. They aren't a journal's decision.
 
 ## 1. Title, abstract and keywords (11 checks, 36 points)
 
